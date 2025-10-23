@@ -1,0 +1,78 @@
+body {
+    font-family: Verdana;
+    background: linear-gradient(180deg, #fff9e6 0%, #ffebee 100%);
+    color: #222;
+    text-align: center;
+    
+}
+
+
+h1 {
+    color: #ff0000;
+    text-shadow: 2px 2px #ffcc00;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+form {
+    background-color: #ffffffcc;
+    border: 4px solid #000;
+    border-radius: 15px;
+    padding: 20px;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+label, h3, p {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 12px;
+}
+
+input[type="text"] {
+    border: 2px solid #ff0000;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 12px;
+    width: 80%;
+    text-align: center;
+    background-color: #fff8f8;
+}
+
+button {
+    margin-top: 12px;
+    background: linear-gradient(180deg, #ff0000 50%, #ffffff 50%);
+    border: 3px solid #000;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-family: Verdana;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border: 3px solid #000;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    margin-top: 10px;
+}
+
+ol {
+    list-style: none;
+    padding: 0;
+}
+
+ol li {
+    background-color: #ffcc00;
+    border: 2px solid #000;
+    border-radius: 8px;
+    margin: 5px auto;
+    padding: 5px;
+    width: 80%;
+    font-size: 12px;
+}
